@@ -1,0 +1,36 @@
+# Директории сборки
+build/
+dist/
+release/
+debug/
+SFML/
+
+# Файлы настроек Qt Creator и проектов
+*.user
+*.pro.user
+*.shared
+.qmake.stash
+
+*.cache
+*.qmlcache
+*.log
+*.tmp
+
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+*.qmake
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+*.app
+*.pdb
+*.idb
+*.ilk
+
+.vscode/
+*.swp
+*.swo
